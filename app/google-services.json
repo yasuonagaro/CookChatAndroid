@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835288392065",
+    "project_id": "cookchat-f037e",
+    "storage_bucket": "cookchat-f037e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835288392065:android:90e318731e3f6f6a6fc880",
+        "android_client_info": {
+          "package_name": "jp.techacademy.yasuo.nagaro.cookchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5F_yCc63uAzt70hKN7VBJgabAZlPEreU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
